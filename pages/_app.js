@@ -43,4 +43,4 @@ class MyApp extends App {
   }
 }
 
-export default withStore(MyApp);
+export default withStore(MyApp);

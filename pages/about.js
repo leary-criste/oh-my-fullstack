@@ -22,4 +22,4 @@ class About extends PureComponent {
   }
 }
 
-export default About;
+export default About;
